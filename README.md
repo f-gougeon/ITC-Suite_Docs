@@ -216,52 +216,55 @@ For additional info on how to run the ITC-Suite,
 one should check the ITC-Suite Manual from 2010 (meant for the PCI environment).
 It is highly recommended to read the first 12 pages to get a good overview of the ITC-Suite.
 
-
 <P> Gougeon, F.A. 2010.
-<a	https://ostrnrcan-dostrncan.canada.ca/handle/1845/247283">
+<A HREF="https://ostrnrcan-dostrncan.canada.ca/handle/1845/247283">
 The ITC Suite Manual : A Semi-Automatic Individual Tree Crown (ITC) Approach to Forest Inventories. </A>
 Natural Resources Canada, Canadian Forest Service, Pacific Forestry Centre, 
 Victoria, B.C. Canada.  June 2010. 92 &nbsp;p. </P>
 
 <P>
 These Web pages illustrate some use of the ITC-Suite:
-<BR>
-<B>N.B.:</B> For testing purposes, these are not pointing at "real" Web pages at the moment (<B>no live link</B>)
-<BR> Modern versions of these HTMLs to be moved to GitHub Web service eventually.
-
-<!-- [Individual tree crown (ITC) techniques](https://cfs.nrcan.gc.ca/projects/102) -->
-
-[Individual tree crown (ITC) techniques]
-
-<-- (./html-pdf/FG_ITC_Techniques_2026.html.pdf) -->
-
-<A HREF="https://f-gougeon.github.io/ITC-Suite_Docs/ITC_Techniques/FG_ITC_Techniques_2026.html">
-
-
-
-
-<!-- [ITC analysis of satellite images](https://cfs.nrcan.gc.ca/projects/103) -->
-[ITC analysis of satellite images]
-<-- (./html-pdf/FG_ITC_Ana_Sat_Ima_2026.html.pdf) -->
-
-<A HREF="https://f-gougeon.github.io/ITC-Suite_Docs/ITC_Ana_Sat_Ima/FG_ITC_Ana_Sat_Ima_2026.html">
-
-<!-- [ITC analysis of aerial images](https://cfs.nrcan.gc.ca/projects/113) -->
-[ITC analysis of aerial images](./html-pdf/FG_ITC_Ana_Aerial_Ima_2026.html.pdf)
-
-<!-- [Forest regeneration assessment techniques](https://cfs.nrcan.gc.ca/projects/114) -->
-[Forest regeneration assessment techniques](./html-pdf/FG_Regen_2026.html.pdf)
 
 <P>
-Publications about the ITC-Suite and its many applications can be found at:
+<!-- [Individual tree crown (ITC) techniques](https://cfs.nrcan.gc.ca/projects/102) -->
+<!-- [Individual tree crown (ITC) techniques] (./html-pdf/FG_ITC_Techniques_2026.html.pdf) -->
+<A HREF="https://f-gougeon.github.io/ITC-Suite_Docs/ITC_Techniques/FG_ITC_Techniques_2026.html"> 
+Individual tree crown (ITC) techniques
+</A>
+
+<P>
+<!-- [ITC analysis of satellite images](https://cfs.nrcan.gc.ca/projects/103) -->
+<!--  [ITC analysis of satellite images] (./html-pdf/FG_ITC_Ana_Sat_Ima_2026.html.pdf) -->
+<A HREF="https://f-gougeon.github.io/ITC-Suite_Docs/ITC_Ana_Sat_Ima/FG_ITC_Ana_Sat_Ima_2026.html"> 
+ITC analysis of satellite images </A>
+
+<P>
+<!-- [ITC analysis of aerial images](https://cfs.nrcan.gc.ca/projects/113) 
+[ITC analysis of aerial images](./html-pdf/FG_ITC_Ana_Aerial_Ima_2026.html.pdf) -->
+<A HREF="https://f-gougeon.github.io/ITC-Suite_Docs/ITC_Ana_Aerial_Ima/FG_ITC_Ana_Aerial_Ima_2026.html"> 
+ITC analysis of aerial images </A>
+
 	
-[List of FG's Publications](./html-pdf/publications_e.html.pdf)
+<P>
+<!-- [Forest regeneration assessment techniques](https://cfs.nrcan.gc.ca/projects/114)
+[Forest regeneration assessment techniques](./html-pdf/FG_Regen_2026.html.pdf) -->
+<A HREF="https://f-gougeon.github.io/ITC-Suite_Docs/Regeneration/FG_Regen_2026.html"> 
+Forest regeneration assessment techniques </A>
+	
+<P>
+Publications about the ITC-Suite and its many applications can be found at:
+
+<!-- [List of FG's Publications](./html-pdf/publications_e.html.pdf) -->
+<A HREF="https://f-gougeon.github.io/ITC-Suite_Docs/FG_CV/publications_e.html"> 
+Publications </A>
 
 Thanks,
 		François
 
+<!-- [François A. Gougeon CV](./html-pdf/FG_CV_2026.html.pdf) -->
 
-[François A. Gougeon CV](./html-pdf/FG_CV_2026.html.pdf)
+<A HREF="https://f-gougeon.github.io/ITC-Suite_Docs/FG_CV/FG_CV_2026.html"> 
+François A. Gougeon CV </A>
 
 <P>
 
