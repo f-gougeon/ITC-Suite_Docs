@@ -218,7 +218,7 @@ It is highly recommended to read the first 12 pages to get a good overview of th
 
 
 <P> Gougeon, F.A. 2010.
-<A HREF="https://ostrnrcan-dostrncan.canada.ca/handle/1845/247283">
+<a	https://ostrnrcan-dostrncan.canada.ca/handle/1845/247283">
 The ITC Suite Manual : A Semi-Automatic Individual Tree Crown (ITC) Approach to Forest Inventories. </A>
 Natural Resources Canada, Canadian Forest Service, Pacific Forestry Centre, 
 Victoria, B.C. Canada.  June 2010. 92 &nbsp;p. </P>
@@ -229,12 +229,22 @@ These Web pages illustrate some use of the ITC-Suite:
 <B>N.B.:</B> For testing purposes, these are not pointing at "real" Web pages at the moment (<B>no live link</B>)
 <BR> Modern versions of these HTMLs to be moved to GitHub Web service eventually.
 
-<!-- [Individual tree crown (ITC) techniques](https://cfs.nrcan.gc.ca/projects/102)
-[Individual tree crown (ITC) techniques](./html-pdf/FG_ITC_Techniques_2026.html.pdf) -->
-<A HREF="https://f-gougeon.github.io/ITC-Suite_Docs/ITC_Ana_Sat_Ima/FG_ITC_Ana_Sat_Ima_2026.html">
+<!-- [Individual tree crown (ITC) techniques](https://cfs.nrcan.gc.ca/projects/102) -->
+
+[Individual tree crown (ITC) techniques]
+
+<-- (./html-pdf/FG_ITC_Techniques_2026.html.pdf) -->
+
+<A HREF="https://f-gougeon.github.io/ITC-Suite_Docs/ITC_Techniques/FG_ITC_Techniques_2026.html">
+
+
+
 
 <!-- [ITC analysis of satellite images](https://cfs.nrcan.gc.ca/projects/103) -->
-[ITC analysis of satellite images](./html-pdf/FG_ITC_Ana_Sat_Ima_2026.html.pdf)
+[ITC analysis of satellite images]
+<-- (./html-pdf/FG_ITC_Ana_Sat_Ima_2026.html.pdf) -->
+
+<A HREF="https://f-gougeon.github.io/ITC-Suite_Docs/ITC_Ana_Sat_Ima/FG_ITC_Ana_Sat_Ima_2026.html">
 
 <!-- [ITC analysis of aerial images](https://cfs.nrcan.gc.ca/projects/113) -->
 [ITC analysis of aerial images](./html-pdf/FG_ITC_Ana_Aerial_Ima_2026.html.pdf)
