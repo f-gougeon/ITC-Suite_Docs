@@ -229,8 +229,9 @@ These Web pages illustrate some use of the ITC-Suite:
 <B>N.B.:</B> For testing purposes, these are not pointing at "real" Web pages at the moment (<B>no live link</B>)
 <BR> Modern versions of these HTMLs to be moved to GitHub Web service eventually.
 
-<!-- [Individual tree crown (ITC) techniques](https://cfs.nrcan.gc.ca/projects/102) -->
-[Individual tree crown (ITC) techniques](./html-pdf/FG_ITC_Techniques_2026.html.pdf)
+<!-- [Individual tree crown (ITC) techniques](https://cfs.nrcan.gc.ca/projects/102)
+[Individual tree crown (ITC) techniques](./html-pdf/FG_ITC_Techniques_2026.html.pdf) -->
+<A HREF="https://f-gougeon.github.io/ITC-Suite_Docs/ITC_Ana_Sat_Ima/FG_ITC_Ana_Sat_Ima_2026.html">
 
 <!-- [ITC analysis of satellite images](https://cfs.nrcan.gc.ca/projects/103) -->
 [ITC analysis of satellite images](./html-pdf/FG_ITC_Ana_Sat_Ima_2026.html.pdf)
